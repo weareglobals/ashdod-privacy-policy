@@ -11,4 +11,4 @@ concurrency:
   cancel-in-progress: false
 jobs:
   release:
-    uses: weareglobals/.github/.github/workflows/release.yml@8c59bfe12abb40aa5b3db60e37b2c3fa17012547
+    uses: weareglobals/.github/.github/workflows/release.yml@7ce0f834d2d08ef18573e4f1f443da44aa6f4d1b
