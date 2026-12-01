@@ -9,4 +9,4 @@ permissions:
   pull-requests: read
 jobs:
   governanca:
-    uses: weareglobals/.github/.github/workflows/governanca.yml@ce4794062fb9a409d741afbe39c1fe7b22776642
+    uses: weareglobals/.github/.github/workflows/governanca.yml@7ce0f834d2d08ef18573e4f1f443da44aa6f4d1b
